@@ -25,7 +25,7 @@ app = FastAPI(
     version="0.1.0",
     description="Ingests three synthetic source systems into raw, curated and context zones, records lineage "
                 "from source to context record, hides restricted columns by role, and answers lineage questions "
-                "from the catalogue. PRD: PRD-CH36-AGENT-DATA-ARCHITECTURE.",
+                "from the catalogue.",
 )
 
 

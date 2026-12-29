@@ -13,7 +13,7 @@ from app.config import Settings
 
 
 def lake_formation_grant(role_arn: str, table: str, excluded_columns: list[str]) -> dict[str, Any]:
-    """The column-level grant the PRD asks for: the role sees the table minus restricted columns."""
+    """The column-level grant the design asks for: the role sees the table minus restricted columns."""
     return {"Principal": {"DataLakePrincipalIdentifier": role_arn},
             "Resource": {"TableWithColumns": {"DatabaseName": "agent_context", "Name": table,
                                               "ColumnWildcard": {"ExcludedColumnNames": excluded_columns}}},

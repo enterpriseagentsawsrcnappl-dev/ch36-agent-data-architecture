@@ -1,6 +1,6 @@
 """Deterministic question parser for the lineage assistant.
 
-The PRD has no model-driven agent in the core path, so the assistant uses keyword rules. This keeps
+The design has no model-driven agent in the core path, so the assistant uses keyword rules. This keeps
 tests offline and makes the answers reproducible. No LLM adapter is included.
 """
 

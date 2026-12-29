@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     aws_region: str = "us-east-1"
     context_table: str = "agent-context"
     raw_bucket: str = "agent-data-raw-zone"
-    freshness_hours: float = 1.0             # PRD: pipeline freshness within 1 hour for test sources
+    freshness_hours: float = 1.0             # pipeline freshness within 1 hour for test sources
 
 
 @lru_cache
